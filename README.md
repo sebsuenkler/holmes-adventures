@@ -1,6 +1,6 @@
-# Holmes Cases
+# Holmes Adventures
 
-Downloadable case packages (DLCs) for the Sherlock Holmes text adventure.
+A Sherlock Holmes text adventure with a touch of cosmic horror. This repository holds the app builds and the downloadable case packages (DLCs).
 
 The game loads these packages directly through its **More Cases** section, so you normally never need to download anything by hand.
 
